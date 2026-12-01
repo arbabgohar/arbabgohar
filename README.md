@@ -1,6 +1,6 @@
 # Experience
 
-## Quality & Software V&V Engineer 
+## Quality & Software Engineer 
 **InSitu Technologies Inc.** | Internship  
 **Feb 2025 – Present** | United States | On-site
 - Support the full SDLC for IEC 62304 Class B software: requirements, design, development, risk analysis, testing, and validation
