@@ -3,20 +3,18 @@
 ## Quality & Software V&V Engineer 
 **InSitu Technologies Inc.** | Internship  
 **Feb 2025 – Present** | United States | On-site
-- Designed and executed manual and automated test cases under IEC 62304, mapping each case to software requirements and risk controls to maintain full requirements-to-test traceability.
-- Wrote and ran automated regression checks using Python and Selenium across a suite of approximately 102 test cases alongside manual test execution to verify software functionality.
-- Executed performance and functionality test protocols for a Class III intravascular device as part of a 5-year real-time aging study, documenting results in the eQMS.
-- Maintained traceability between requirements, test results, and logged defects in the eQMS and bug tracking system to support release readiness review.
-- Investigated a customer complaint using PFMEA, performed root cause analysis, and documented findings in the product monitoring form to support post-market surveillance reporting.
-- Closed CAPAs for software documentation gaps by diagnosing issues and coordinating fixes with engineering and quality teams.
-- IQ/OQ/PQ protocols for new cleanroom equipment and sterilizer validation, scripting test steps and tracking
-deviations through closure; supported packaging validation covering seal strength, bubble, and dye tests.
-- Assisted in Scrum planning for the SaMD design phase, supporting definition of intended use, hazard identification, and drafting of
-the risk management plan under ISO 14971.
-- Supported computer system validation (CSV) across the software lifecycle using the V-model, performing SOUP validation and
-ensuring compliance with IEC 62304, ISO 82304, and FDA cybersecurity guidance.
-
-
+- Support the full SDLC for IEC 62304 Class B software: requirements, design, development, risk analysis, testing, and validation
+- Manage requirements, risks, and test evidence in Jama Connect, maintaining end-to-end traceability from requirements to hazards, risk controls, and tests
+- Develop and execute manual and automated test cases (functional, negative, boundary) in TestRail, with defects tracked in Jira
+- Maintain requirements traceability matrices linking requirements, acceptance criteria, hazards, and risk controls
+- Perform computer system validation, SOUP assessment, and software risk management per ISO 14971
+- Contribute to 510(k) submissions, preparing software documentation, V&V evidence, and risk files
+- Plan PCCPs (Predetermined Change Control Plans), defining anticipated software changes, modification protocols, and verification and impact assessment methods
+- Maintain eQMS documentation compliant with 21 CFR Part 11
+- Built and maintain a centralized Python application integrating business systems, databases, and manufacturing workflows to improve traceability and reduce manual work
+- Execute IQ/OQ/PQ, including sterilizer qualification and packaging validation, using statistical sampling and destructive and non-destructive testing
+- Write test protocols with engineering and QA teams and support cleanroom environmental monitoring and calibration tracking
+- Lead root cause analysis using Fishbone and 5 Whys to support CAPAs and nonconformance investigations
 **Skills:** AI Engineering, API Integration, Medical Device Quality Systems, Process Validation, Automation, C#, SQL, Minitab, eQMS, Regulatory Compliance, TestRail, Polarion ALM, Jira, HIPPA compliance, HL7
 
 ---
@@ -36,10 +34,6 @@ ensuring compliance with IEC 62304, ISO 82304, and FDA cybersecurity guidance.
 ### Education:
 Mankato State University, Minnesota                                                           _expected December 2026_
 
-### Currently working on:
-- ERP INSITU
-- Limen (Class B medical software for stent sizing and guide catheter recommendation)
-- Agent Triage for complaint handling 
 
 
 ## Certifications
